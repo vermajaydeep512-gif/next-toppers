@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Next Toppers — Prepare Yourself</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- floating emojis -->
+  <div class="float heart" style="left:6%"></div>
+  <div class="float balloon" style="left:26%"></div>
+  <div class="float heart" style="left:54%"></div>
+  <div class="float balloon" style="left:82%"></div>
+
+  <!-- header -->
+  <header class="landing-header glass">
+    <div class="brand">NEXT TOPPERS</div>
+    <nav>
+      <a class="nav-link" href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <!-- landing content -->
+  <main class="landing page glass">
+    <h1 id="landingTitle" class="typewriter">NEXT TOPPERS</h1>
+    <p class="lead">Prepare Yourself — chapterwise study notes, ACP practice & quizzes for CBSE Class 10 (2026). Practice smart, score high.</p>
+
+    <div class="cards">
+      <article class="card c1">
+        <h3>Motivation</h3>
+        <p>Small consistent steps beat occasional cramming. Build a daily routine and keep improving.</p>
+      </article>
+
+      <article class="card c2">
+        <h3>Discipline</h3>
+        <p>Practice, revise, test. Discipline turns practice into performance — focus on high-yield topics.</p>
+      </article>
+
+      <article class="card c3">
+        <h3>Success</h3>
+        <p>Revision + timed practice = confidence. Use ACPs to simulate exam pressure.</p>
+      </article>
+    </div>
+
+    <div class="cta">
+      <a class="btn" href="login.html">Login to Start</a>
+      <button class="btn ghost" onclick="scrollToLogin()">Quick Login (scroll)</button>
+    </div>
+
+    <div class="about glass mini">
+      <h4>About Next Toppers</h4>
+      <p>Next Toppers is a student-first preparation portal — concise notes, chapterwise ACPs and quizzes built to practice and revise fast.</p>
+    </div>
+
+    <footer class="mini small">© <span id="year"></span> Next Toppers — built by Jaydeep with ChatGPT</footer>
+  </main>
+
+  <script src="app.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
